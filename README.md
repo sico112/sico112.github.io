@@ -5,7 +5,7 @@ A general studio site, with one folder per game. Plain HTML, no build step.
 - `index.html`: Sico Studios home page with the list of games and apps
 - `privacy.html`: links to each game's privacy policy
 - `unlatch/index.html` and `unlatch/privacy.html`: the Unlatch page and its policy
-- `citadel-nights/privacy.html`: Citadel Nights – City Defense privacy policy and credits (the game's Settings link here; no game page or home-page card until release)
+- `citadel-nights/index.html` and `citadel-nights/privacy.html`: the Citadel Nights – City Defense page (screenshots in `citadel-nights/img/`, from the Play screenshots) and its privacy policy and credits (the game's Settings link here; also the App Store Support URL, `privacy.html#contact`)
 - `app-ads.txt`: for AdMob; it must stay at the site root and covers all games
 
 ## Before publishing

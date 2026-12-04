@@ -57,3 +57,6 @@ footer a { color: var(--muted); }
 .card.game .more { color: var(--accent2); margin-top: 8px; }
 .card.game:hover { border-color: var(--accent); }
 @media (max-width: 600px) { .card.game { flex-direction: column; align-items: flex-start; } .card.game img { width: 100%; max-width: 260px; } }
+.hero .soon { font-size: 16px; margin: 14px auto 0; }
+.shots.wide img { height: 400px; }
+@media (max-width: 600px) { .shots.wide img { height: 220px; } }
