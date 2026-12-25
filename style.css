@@ -61,3 +61,4 @@ footer a { color: var(--muted); }
 .shots.wide img { height: 400px; }
 @media (max-width: 600px) { .shots.wide img { height: 220px; } }
 .stores { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.badge.off { background: var(--panel); color: var(--muted); border: 1px solid var(--line); cursor: default; }
