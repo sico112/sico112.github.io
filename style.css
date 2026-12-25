@@ -60,3 +60,4 @@ footer a { color: var(--muted); }
 .hero .soon { font-size: 16px; margin: 14px auto 0; }
 .shots.wide img { height: 400px; }
 @media (max-width: 600px) { .shots.wide img { height: 220px; } }
+.stores { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
