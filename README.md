@@ -6,7 +6,7 @@ A general studio site, with one folder per game. Plain HTML, no build step.
 - `privacy.html`: links to each game's privacy policy
 - `unlatch/index.html` and `unlatch/privacy.html`: the Unlatch page and its policy
 - `citadel-nights/index.html` and `citadel-nights/privacy.html`: the Citadel Nights – City Defense page (screenshots in `citadel-nights/img/`, from the Play screenshots) and its privacy policy and credits (the game's Settings link here; also the App Store Support URL, `privacy.html#contact`)
-- `fixer-frenzy/index.html` and `fixer-frenzy/privacy.html`: the Fixer Frenzy page (screenshots in `fixer-frenzy/img/`) and its privacy policy and credits (Play privacy policy URL: https://sico112.github.io/fixer-frenzy/privacy.html). Update the policy before ads are added.
+- `fixer-frenzy/index.html` and `fixer-frenzy/privacy.html`: the Fixer Frenzy page (screenshots in `fixer-frenzy/img/`) and its privacy policy and credits (Play privacy policy URL: https://sico112.github.io/fixer-frenzy/privacy.html). Update the policy before ads are added. `fixer-frenzy/licences.html` holds the licence texts; it is made by `tools/licences_page.py` in the game's repository, don't edit it by hand.
 - `app-ads.txt`: for AdMob; it must stay at the site root and covers all games
 
 ## Before publishing
